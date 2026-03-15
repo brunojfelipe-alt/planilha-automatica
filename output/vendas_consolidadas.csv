@@ -1,0 +1,16 @@
+,data,produto,categoria,quantidade,preco_unitario,loja,faturamento
+0,2024-01-02,mousegamer,perifericos,2,120.0,Loja 1,240.0
+1,2024-01-03,mousegamer,perifericos,1,120.0,Loja 1,120.0
+2,2024-01-05,tecladomecanico,perifericos,1,350.0,Loja 2,350.0
+0,2024-01-05,tecladomecanico,perifericos,1,350.0,Loja 2,350.0
+3,2024-01-07,"monitor24""",monitores,2,900.0,Loja 1,1800.0
+4,2024-01-08,webcamhd,perifericos,3,200.0,Loja 2,600.0
+2,2024-01-08,webcamhd,perifericos,3,200.0,Loja 2,600.0
+0,2024-01-10,"monitor24""",monitores,1,900.0,Loja 3,900.0
+1,2024-01-11,webcamhd,perifericos,2,200.0,Loja 1,400.0
+1,2024-01-11,webcamhd,perifericos,2,200.0,Loja 1,400.0
+2,2024-01-12,tecladomecanico,perifericos,1,350.0,Loja 3,350.0
+3,2024-01-13,mousegamer,perifericos,4,120.0,Loja 2,480.0
+3,2024-01-13,mousegamer,perifericos,4,120.0,Loja 2,480.0
+4,2024-01-14,"monitor24""",monitores,1,900.0,Loja 2,900.0
+4,2024-01-14,"monitor24""",monitores,1,900.0,Loja 2,900.0

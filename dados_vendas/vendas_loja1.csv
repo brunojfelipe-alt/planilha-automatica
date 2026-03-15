@@ -1,0 +1,6 @@
+data,produto,categoria,quantidade,preco_unitario,loja
+2024-01-02, Mouse Gamer ,Perifericos,2,120.00,Loja 1
+2024-01-03,mouse gamer,perifericos,1,120.00,Loja 1
+2024-01-05,Teclado Mecânico,Perifericos,1,350.00,Loja 2
+2024-01-07,monitor 24",monitores,2,900.00,Loja 1
+2024-01-08, Webcam HD,Perifericos,3,200.00,Loja 2
